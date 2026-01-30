@@ -9,6 +9,9 @@ setuptools = "*"
 djangorestframework = "*"
 markdown = "*"
 django-filter = "*"
+django-allauth = "*"
+dj-rest-auth = "*"
+requests = "*"
 
 [dev-packages]
 
